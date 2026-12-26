@@ -1,0 +1,1 @@
+ALTER TABLE orders ADD COLUMN expected_ready_at TIMESTAMPTZ;

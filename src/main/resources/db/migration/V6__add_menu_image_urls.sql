@@ -1,0 +1,2 @@
+ALTER TABLE dish_categories ADD COLUMN image_url VARCHAR(2048);
+ALTER TABLE dishes ADD COLUMN image_url VARCHAR(2048);
